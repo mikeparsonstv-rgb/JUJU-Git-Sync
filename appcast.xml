@@ -6,6 +6,25 @@
     <description>Updates for JUJU Git Sync</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Sat, 19 Dec 2026 13:51:05 GMT</pubDate>
+      <sparkle:version>202612191349</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU Git Sync 1.0</h3>
+<ul>
+<li>A verified, add-only mirror of your GitHub account: nothing deleted or overwritten on either side</li>
+<li>A PDF report after every sync and every Verify (Sync ▸ Show Last Report, Export Report…)</li>
+<li>Full hash check of every mirror once a month, and Verify Archive Now; damaged mirrors rebuilt beside the old copy</li>
+<li>Faster syncs when nothing has changed: 48 repositories, fully checked, in 48 seconds</li>
+<li>The JUJU dog and &quot;Git Sync&quot; in the title bar, as in JUJU Keep Up</li>
+<li>Shows which GitHub account is signed in, with Sign In… when needed</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Git-Sync/releases/download/v1.0.0-202612191349/JUJU-Git-Sync-1.0.0-202612191349.zip" length="3876532" type="application/octet-stream" sparkle:edSignature="52nuU5v6g+x08ozyT33N0fwqrvDbjW/ZR6CRJ4bgw18bUdia2HQM2aNdocCPtuXsDDBjUYLorWssRAczYETnDg=="/>
+    </item>
+    <item>
       <title>Version 0.3.0</title>
       <pubDate>Sat, 19 Dec 2026 13:11:18 GMT</pubDate>
       <sparkle:version>202612191305</sparkle:version>
