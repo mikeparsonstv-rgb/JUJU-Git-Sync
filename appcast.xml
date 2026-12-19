@@ -5,5 +5,23 @@
     <link>https://raw.githubusercontent.com/mikeparsonstv-rgb/JUJU-Git-Sync/main/appcast.xml</link>
     <description>Updates for JUJU Git Sync</description>
     <language>en</language>
+    <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Sat, 19 Dec 2026 13:11:18 GMT</pubDate>
+      <sparkle:version>202612191305</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU Git Sync 0.3.0</h3>
+<ul>
+<li>Updates itself: Check for Updates… in the app menu, and a daily check</li>
+<li>Full hash check of every mirror once a month, and Verify Archive Now in the Sync menu</li>
+<li>A damaged mirror is rebuilt from GitHub beside the damaged copy; nothing is deleted</li>
+<li>Faster syncs when nothing has changed</li>
+<li>Shows which GitHub account is signed in, with Sign In… when needed</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Git-Sync/releases/download/v0.3.0-202612191305/JUJU-Git-Sync-0.3.0-202612191305.zip" length="3723482" type="application/octet-stream" sparkle:edSignature="ZMdV8DX4o/cM/rGizNKw1P7aNa0OniIzXfVz4SSUkduIYeVTA1k+IDGV5xa00mRCnqi/DlfLuP28uTroSO05CQ=="/>
+    </item>
   </channel>
 </rss>
